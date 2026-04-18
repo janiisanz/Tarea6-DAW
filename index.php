@@ -28,3 +28,15 @@ class Inventario {
         return true;
     }
 }
+
+/**
+* Calcula el valor total del inventario
+* * @return float Suma total de (precio * cantidad)
+*/
+public function calcularTotal() {
+    $total = 0;
+    foreach ($this->productos as $p) {
+        $total += ($p['precio'] * $p['cantidad']);
+    }
+    return $total;
+}
